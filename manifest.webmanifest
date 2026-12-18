@@ -1,0 +1,9 @@
+{
+  "name": "Basket: cheapest groceries in Trinidad",
+  "short_name": "Basket",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#15803d",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
