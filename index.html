@@ -7,12 +7,17 @@
     <meta name="theme-color" content="#15803d" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="description" content="Build your grocery list and see which supermarket in Trinidad is cheapest." />
+    <script>
+      try { var t = localStorage.getItem('basket.theme') || 'system';
+        if (t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
     <title>Basket: cheapest groceries in Trinidad</title>
     <meta name="claude:search" content="A mobile grocery price comparison app for Trinidad. Shoppers build a shopping list and see which supermarket is cheapest for the whole list, or the best two-store split. Store owners list their shop and prices, and an admin approves price reports. Green, clean, app-like layout with a bottom tab bar, running on sample data." />
-    <script type="module" crossorigin src="./index-C8ko2hP8.js"></script>
-    <link rel="stylesheet" crossorigin href="./index-V_4YgXSD.css">
+    <script type="module" crossorigin src="./index-yF7pFKZT.js"></script>
+    <link rel="stylesheet" crossorigin href="./index-Dv-uoQVR.css">
   </head>
-  <body class="bg-stone-50">
+  <body class="bg-stone-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100">
     <div id="root"></div>
   </body>
 </html>
